@@ -193,6 +193,12 @@
 			"dst": ["tag:komodo-core", "tag:komodo-periphery"],
 			"ip":  ["8120", "9120", "443"],
 		},
+		// Allow perchnet's bootc fleet nodes to reach briorg's Komodo core (tcp 9120).
+		{
+			"src": ["tag://perchnet/bootc-fleet"],
+			"dst": ["tag:komodo-core"],
+			"ip":  ["tcp:9120"],
+		},
 		{
 			"src": ["*"],
 			"dst": ["tag:web-ingress"],
